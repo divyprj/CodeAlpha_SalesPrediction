@@ -1,6 +1,6 @@
 # Sales Prediction using Python
 
-[![Python CI](https://github.com/CodeAlpha/CodeAlpha_SalesPrediction/actions/workflows/ci.yml/badge.svg)](https://github.com/CodeAlpha/CodeAlpha_SalesPrediction/actions/workflows/ci.yml)
+[![Python CI](https://github.com/divyprj/CodeAlpha_SalesPrediction/actions/workflows/ci.yml/badge.svg)](https://github.com/divyprj/CodeAlpha_SalesPrediction/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A production-ready, modular Machine Learning pipeline in Python that predicts sales volume based on advertising budgets spent on TV, Radio, and Newspaper.
