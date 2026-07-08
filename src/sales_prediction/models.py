@@ -10,7 +10,11 @@ import seaborn as sns  # noqa: E402
 from sklearn.preprocessing import StandardScaler  # noqa: E402
 from sklearn.linear_model import LinearRegression  # noqa: E402
 from sklearn.ensemble import RandomForestRegressor  # noqa: E402
-from sklearn.metrics import mean_squared_error, mean_absolute_error, r2_score  # noqa: E402
+from sklearn.metrics import (
+    mean_squared_error,
+    mean_absolute_error,
+    r2_score,
+)  # noqa: E402
 from typing import Tuple, Dict  # noqa: E402
 
 logger = logging.getLogger(__name__)
